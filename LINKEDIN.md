@@ -19,7 +19,7 @@
 >
 > Built with React, TypeScript and Tailwind. The power, heat, labeling and validation logic is a pure TypeScript module covered by 49 unit tests. Fully client-side and hosted free on Vercel.
 
-**Link:** add your Vercel URL and GitHub repository URL here once they are published.
+**Link:** https://datacenter-rack-planner.vercel.app (code: https://github.com/wfazli52/datacenter-rack-planner)
 
 ## Resume bullets
 

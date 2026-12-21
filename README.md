@@ -4,6 +4,8 @@
 
 A browser-based tool for planning **data center racks, power and cabling**. You lay out 42U rack elevations with drag and drop, and it checks your A+B redundant power budget against the 80% continuous-load rule. It also works out heat load and weight, and generates ANSI/TIA-606 style cable labels, with CSV exports for the cable schedule and asset inventory.
 
+**Live demo:** [datacenter-rack-planner.vercel.app](https://datacenter-rack-planner.vercel.app)
+
 It runs fully client-side (no backend, no account) and is built with **Vite + React + TypeScript + Tailwind CSS**. The calculation engine is a pure TypeScript module covered by **Vitest** tests.
 
 ![DC Rack Planner: floor plan with hot/cold aisles, rack elevation and power checks](docs/screenshot.jpg)
